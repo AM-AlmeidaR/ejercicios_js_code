@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: left;
+    margin-top: 50px;
+    background-color: #f0f0f0;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+container {
+    padding: 20px;
+}
+
+h1, p {
+    mix-blend-mode: difference;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin-top: 20px;
+    width: 215px;
+}
+
+#input_text {
+    min-height: 40px;
+    font-size: 18px;
+}
+
+#input-1,
+#input-2 {
+    width: 130px;
+    padding: 10px;
+    font-size: 18px;
+    margin: 10px;
+}
+
+.calc-btn {
+    padding: 10px 15px;
+    font-size: 18px;
+    margin: 5px;
+    width: 60px;
+}
+
+.timerBtn {
+    padding: 10px 15px;
+    font-size: 18px;
+    margin: 5px;
+    width: 100px;
+}
+
+li {
+    font-size: 18px;
+    margin: 5px;
+    padding: 5px;
+}
+
+#timer {
+    font-size: 48px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#length, 
+#password, 
+#generate, 
+#remove
+ {
+    width: 280px;
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+#content {
+    width: 400px;
+    height: 200px;
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 20px;
+}
